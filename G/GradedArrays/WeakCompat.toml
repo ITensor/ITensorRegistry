@@ -4,6 +4,9 @@ TensorKit = "0.17"
 ["0.17-0"]
 SUNRepresentations = "0.4"
 
+["0.17.14-0"]
+GPUArraysCore = "0.2"
+
 ["0.2-0.2.3"]
 TensorAlgebra = "0.2.7-0.2"
 
