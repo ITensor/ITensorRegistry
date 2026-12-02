@@ -33,6 +33,9 @@ ScopedValues = "7e506255-f358-4e82-b7e4-beb19740aa63"
 ["0.17.14-0"]
 Adapt = "79e6a3ab-5dfb-504d-930d-738a2a938a0e"
 
+["0.17.19-0"]
+TupleTools = "9d95972d-f1c8-5527-a6e0-b4b365fa01f6"
+
 ["0.2-0"]
 LinearAlgebra = "37e2e46d-f89d-539d-b4ee-838fcccc9c8e"
 
