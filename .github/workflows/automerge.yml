@@ -1,7 +1,7 @@
 name: Auto-merge registrator PRs after 10 minutes
 
 on:
-  pull_request_target:
+  pull_request:
     types: [opened, reopened, synchronize, ready_for_review]
   issue_comment:
     types: [created]
@@ -19,7 +19,7 @@ jobs:
   merge:
     # Only run for PR events, or PR comments that contain "Commit:"
     if: >
-      github.event_name == 'pull_request_target' ||
+      github.event_name == 'pull_request' ||
       (github.event.issue.pull_request != null && contains(github.event.comment.body, 'Commit:'))
     runs-on: ubuntu-latest
     steps:
