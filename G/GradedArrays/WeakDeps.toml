@@ -8,6 +8,9 @@ GPUArraysCore = "46192b85-c4d5-4398-a991-12ede77f4527"
 GPUArrays = "0c68f7d7-f131-5f86-a1c3-88cf8149b2d7"
 KernelAbstractions = "63c18a36-062a-441e-b654-da1e3ab1ce7c"
 
+["0.17.36-0"]
+Mooncake = "da2b9cff-9c12-43a0-ae48-6db2b0edb7d6"
+
 ["0.2-0.4.22"]
 TensorAlgebra = "68bd88dc-f39d-4e12-b2ca-f046b68fcc6a"
 
